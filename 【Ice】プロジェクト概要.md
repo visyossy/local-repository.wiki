@@ -1,1 +1,18 @@
-Welcome to the local-repository wiki!
+# h1.概要
+モンストの発展形でゲームを作りたい
+3Dの概念を与えたモンスト
+そのうち作る
+
+# やりたいこと
+・モンストのように中空にショットできる。
+・中空状態でボタンをタップすると、地面に向かって急降下攻撃。
+・手触り的には64スマブラカービィのファイナルカッター
+
+# パラメータ
+・HP
+・Attack
+・Aerial Speed
+・Attack Circle(地面での攻撃範囲)
+・FinalCutterSkill(落下攻撃で発動するスキル)
+・EffctiveSkill(フレンドのボールに当たったときに発動するスキル)
+・EnemyEffectiveSkill(敵のボールに当たったときに発動するスキル)
